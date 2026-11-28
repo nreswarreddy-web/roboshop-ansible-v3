@@ -28,7 +28,7 @@
 
   - name: download the files
     get_url:
-     url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/main/artifacts/{{ component | lower }}-v4.zip
+     url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/main/artifacts/{{ component | lower }}-{{ app_version }}.zip
      dest: /tmp/{{ component }}.zip
 
   - name: unzip {{ component }}
