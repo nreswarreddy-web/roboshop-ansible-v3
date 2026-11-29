@@ -11,7 +11,7 @@
 
 mongodb_host: mongodb.-{{ env }}.daw92ss.store
 redis_host: redis.-{{ env }}.daw92ss.store
-Catalogue_host: catalogue.-{{ env }}.daw92ss.store
+catalogue_host: catalogue.-{{ env }}.daw92ss.store
 mysql_host: mysql.-{{ env }}.daw92ss.store
 user_host: user.-{{ env }}.daw92ss.store
 cart_host: cart.-{{ env }}.daw92ss.store

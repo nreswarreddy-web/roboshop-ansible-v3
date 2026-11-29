@@ -2,7 +2,7 @@
   hosts: localhost
   connection: local
   vars:
-    instances: ["mongodb" ,"redis", "mysql", "rabbitmq", "shipping" ,"Catalogue", "user", "cart" , "payment" , "frontend"]
+    instances: ["mongodb" ,"redis", "mysql", "rabbitmq", "shipping" ,"catalogue", "user", "cart" , "payment" , "frontend"]
     action: create
     domain_name: daw92ss.store
     ami_id: ami-0055977a6e828a4f4
