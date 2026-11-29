@@ -9,8 +9,8 @@
 # shipping_db_user: "{{ vault_shipping_db_user }}"
 # shipping_db_password: "{{ vault_shipping_db_password }}"
 
-mongodb_host: mongodb.-{{ env }}.daw92ss.store
-redis_host: redis.-{{ env }}.daw92ss.store
+mongodb_host: mongodb-{{ env }}.daw92ss.store
+redis_host: redis-{{ env }}.daw92ss.store
 catalogue_host: catalogue.-{{ env }}.daw92ss.store
 mysql_host: mysql.-{{ env }}.daw92ss.store
 user_host: user.-{{ env }}.daw92ss.store
